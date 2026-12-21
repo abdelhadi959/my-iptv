@@ -251,3 +251,40 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Al Wousta" tvg-logo="https://i5.satexpat.com/cha/ae/al-wousta-95x90.gif" tvg-id="AlWousta.ae" tvg-chno="3" tvg-country="AE" group-title="United Arab Emirates",Al Wousta
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
+
+
+#EXTM3U
+# ===== SPORTS =====
+#EXTINF:-1 group-title="Sports",BEIN Sports News
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/2296
+#EXTINF:-1 group-title="Sports",AR BEIN SPORTS MAX 1 AF
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/56065
+#EXTINF:-1 group-title="Sports",AR BEIN SPORTS MAX 2 AF
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/56066
+#EXTINF:-1 group-title="Sports",AR BEIN SPORTS MAX 1 AS
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/56067
+#EXTINF:-1 group-title="Sports",AR BEIN SPORTS MAX 2 AS
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/56068
+#EXTINF:-1 group-title="Sports",AR BEIN SPORTS MAX 1 AF1
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/56229
+#EXTINF:-1 group-title="Sports",AR BEIN SPORTS MAX 1 FHD AF
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/56230
+#EXTINF:-1 group-title="Sports",BeIN Sport NBA HD
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/49691
+#EXTINF:-1 group-title="Sports",Al Kass 1 HD
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/1138
+#EXTINF:-1 group-title="Sports",Al Kass 2 HD
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/1139
+#EXTINF:-1 group-title="Sports",Al Kass 4 HD
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/50586
+#EXTINF:-1 group-title="Sports",Al Kass 5 HD
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/50587
+#EXTINF:-1 group-title="Sports",Al Kass 4 HEVC
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/52687
+#EXTINF:-1 group-title="Sports",Al Kass 1 HEVC
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/54520
+#EXTINF:-1 group-title="Sports",Al Kass 2 HEVC
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/54521
+#EXTINF:-1 group-title="Sports",Al Kass 3 HEVC
+http://server.sibfungold.info:8080/edyedynson/EYU0z77tZC24hQUiNZWV/54522
+
