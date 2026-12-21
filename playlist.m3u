@@ -1,1 +1,11 @@
 
+#EXTM3U
+
+# === MOROCCO ===
+#EXTINF:-1 tvg-id="2M.ma@SD" group-title="Morocco",2M
+http://185.9.2.18/chid_218/index.m3u8
+
+#EXTINF:-1 tvg-id="2MMonde.ma@SD" group-title="Morocco",2M Monde
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+
+# Add more authorized channel entries below
